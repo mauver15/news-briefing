@@ -1,0 +1,106 @@
+{
+  "generatedAt": "2026-06-03T15:00:00+09:00",
+  "marketStamp": "🇺🇸 미국 6/2 종가 · 🇯🇵 일본 6/2 종가 · 🇰🇷 한국 6/3",
+  "koreaNews": [
+    { "emoji": "🏛️", "title": "한은, 기준금리 동결 시사", "summary": "물가 둔화에도 환율·가계부채 부담으로 신중론 우세. (샘플)" },
+    { "emoji": "🏗️", "title": "정부, 반도체 메가클러스터 인프라 예산 확대", "summary": "전력·용수 인프라 조기 착공 방침. (샘플)" },
+    { "emoji": "🚗", "title": "현대차 전기차 美 판매 회복세", "summary": "IRA 보조금 재정비 후 수요 반등. (샘플)" },
+    { "emoji": "💴", "title": "원/달러 환율 1,3xx원대 등락", "summary": "달러 강세 진정에 변동성 축소. (샘플)" },
+    { "emoji": "📉", "title": "건설·부동산 PF 우려 지속", "summary": "일부 사업장 만기 연장 협상 난항. (샘플)" }
+  ],
+  "worldNews": [
+    { "emoji": "🇺🇸", "title": "美 고용지표 예상 상회", "summary": "연착륙 기대에 금리 인하 시점 후퇴 관측. (샘플)" },
+    { "emoji": "🇪🇺", "title": "ECB 추가 완화 가능성 시사", "summary": "유로존 성장 둔화에 비둘기 기조. (샘플)" },
+    { "emoji": "🇨🇳", "title": "중국 부양책 추가 발표", "summary": "내수·부동산 지원 패키지 확대. (샘플)" },
+    { "emoji": "🛢️", "title": "OPEC+ 감산 연장 논의", "summary": "유가 60달러대 방어 의지. (샘플)" }
+  ],
+  "indices": [
+    { "name": "S&P 500", "close": "5,xxx", "change": "+0.4%", "up": true },
+    { "name": "Dow", "close": "4x,xxx", "change": "+0.2%", "up": true },
+    { "name": "Nasdaq", "close": "1x,xxx", "change": "+0.7%", "up": true },
+    { "name": "Nikkei", "close": "3x,xxx", "change": "-0.3%", "up": false },
+    { "name": "KOSPI", "close": "2,xxx", "change": "+0.5%", "up": true },
+    { "name": "원/달러", "close": "1,3xx", "change": "-3원", "up": false },
+    { "name": "WTI", "close": "$6x.x", "change": "+1.1%", "up": true }
+  ],
+  "fearGreed": { "value": 58, "level": "Greed", "prevDay": 54, "weekAgo": 49, "monthAgo": 41 },
+  "koreaSemiStocks": [
+    { "name": "삼성전자", "code": "005930", "close": "7x,xxx", "change": "+1.2%", "range52w": "5x,xxx ~ 8x,xxx", "ytd": "+9%", "up": true },
+    { "name": "SK하이닉스", "code": "000660", "close": "2xx,xxx", "change": "+2.4%", "range52w": "1xx,xxx ~ 2xx,xxx", "ytd": "+31%", "up": true }
+  ],
+  "koreaSemiNews": [
+    { "emoji": "💾", "title": "SK하이닉스 HBM4 양산 일정 앞당겨", "summary": "엔비디아 차세대 GPU 향 공급 협의. (샘플)" },
+    { "emoji": "🏭", "title": "삼성 파운드리 2nm 수율 개선", "summary": "주요 팹리스 시제품 테이프아웃. (샘플)" },
+    { "emoji": "🔧", "title": "국내 소부장 패키징 수주 확대", "summary": "어드밴스드 패키징 투자 본격화. (샘플)" }
+  ],
+  "globalSemiStocks": [
+    { "ticker": "NVDA", "close": "$1xx", "change": "+1.8%", "up": true },
+    { "ticker": "INTC", "close": "$2x", "change": "-0.6%", "up": false },
+    { "ticker": "AMD", "close": "$1xx", "change": "+1.1%", "up": true },
+    { "ticker": "TSM", "close": "$1xx", "change": "+0.9%", "up": true },
+    { "ticker": "ARM", "close": "$1xx", "change": "+2.2%", "up": true }
+  ],
+  "globalSemiNews": [
+    { "emoji": "🟢", "title": "엔비디아 차세대 플랫폼 로드맵 공개", "summary": "데이터센터 GPU 연간 케이던스 재확인. (샘플)" },
+    { "emoji": "🔵", "title": "인텔 파운드리 외부 고객 추가", "summary": "선단 공정 수주 모멘텀. (샘플)" },
+    { "emoji": "🔴", "title": "AMD MI 시리즈 AI 가속기 점유율 확대", "summary": "하이퍼스케일러 채택 증가. (샘플)" }
+  ],
+  "techNews": [
+    { "emoji": "🤖", "title": "온디바이스 AI NPU 경쟁 가속", "summary": "(샘플)" },
+    { "emoji": "🧠", "title": "HBM 다음 세대 표준 논의", "summary": "(샘플)" },
+    { "emoji": "⚡", "title": "전력반도체(SiC/GaN) 수요 증가", "summary": "(샘플)" },
+    { "emoji": "📡", "title": "차세대 인터커넥트 표준 진전", "summary": "(샘플)" },
+    { "emoji": "🔋", "title": "AI 서버 전력효율 기술 부각", "summary": "(샘플)" }
+  ],
+  "themes": {
+    "ai": [
+      { "title": "프런티어 모델 신규 릴리스", "summary": "추론·멀티모달 성능 향상. (샘플)" },
+      { "title": "AI 인프라 capex 상향", "summary": "주요 빅테크 투자 가이던스 확대. (샘플)" }
+    ],
+    "smr": [
+      { "title": "국내 SMR 설계 인허가 진전", "summary": "(샘플)" },
+      { "title": "해외 PPA 체결 사례 증가", "summary": "(샘플)" }
+    ],
+    "quantum": [
+      { "title": "큐비트 오류정정 신기록 보고", "summary": "(샘플)" },
+      { "title": "상용 양자 클라우드 확대", "summary": "(샘플)" }
+    ],
+    "medical": [
+      { "title": "AI 진단기기 FDA 승인", "summary": "(샘플)" },
+      { "title": "국내 의료AI 임상 성과", "summary": "(샘플)" }
+    ],
+    "datacenter": [
+      { "title": "하이퍼스케일러 액침냉각 도입 확대", "summary": "(샘플)" },
+      { "title": "국내 IDC 전력 확보 이슈", "summary": "(샘플)" }
+    ],
+    "optics": [
+      { "title": "1.6T 옵틱스/CPO 상용화 논의", "summary": "(샘플)" },
+      { "title": "국내 광부품주 수주 모멘텀", "summary": "(샘플)" }
+    ],
+    "robotics": [
+      { "title": "휴머노이드 양산 라인 가동 소식", "summary": "(샘플)" },
+      { "title": "국내 로봇주 신규 계약", "summary": "(샘플)" }
+    ]
+  },
+  "ipo": {
+    "fixed": {
+      "quantinuum": "특이사항 없음 (샘플)",
+      "cerebras": "특이사항 없음 (샘플)",
+      "anthropic": "신규 펀딩 라운드 협의설 (샘플)",
+      "spacex": "텐더오퍼 관련 보도 (샘플)"
+    },
+    "usUnicorns": [
+      { "name": "예시테크", "summary": "S-1 제출 (샘플)" }
+    ],
+    "chinaAsia": [],
+    "thisWeek": [
+      { "name": "예시상장사", "summary": "NASDAQ · 6/5 · $1x~1x · 시총 ~$xB (샘플)" }
+    ]
+  },
+  "topSummary": [
+    { "emoji": "🔥", "title": "HBM 슈퍼사이클 지속", "summary": "메모리 3사 차세대 HBM 경쟁 본격화. (샘플)" },
+    { "emoji": "⚛️", "title": "SMR·원전 모멘텀", "summary": "데이터센터 전력 수요가 원전 테마 견인. (샘플)" },
+    { "emoji": "🦾", "title": "휴머노이드 상용화 가시화", "summary": "양산·수주 뉴스 증가. (샘플)" },
+    { "emoji": "💰", "title": "AI 유니콘 IPO 대기", "summary": "대형 상장 파이프라인 주목. (샘플)" }
+  ]
+}
